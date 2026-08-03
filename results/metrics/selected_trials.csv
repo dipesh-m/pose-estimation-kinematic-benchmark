@@ -1,0 +1,6 @@
+Scenario,Front_MoCap_IK,Front_File,Side_MoCap_IK,Side_File,Front_Lag_s,Side_Lag_s,Front_Align_Corr,Side_Align_Corr,Front_Pair_Score,Side_Pair_Score
+Fast Walking,fast walking03_segment_0_ik.mot,FastWalking2.mot,fast walking01_segment_0_ik.mot,FastWalking1_1.mot,-0.13333333333333333,-0.16666666666666666,0.46610405719254944,0.9189907719100822,-0.029995916219650927,0.7264538544867043
+Jogging,jogging01_segment_0_ik.mot,Jogging2.mot,jogging04_segment_0_ik.mot,Jogging3_good.mot,5.2,-0.8833333333333333,0.22832185734051702,0.769490832933931,-0.13562745333587323,0.461312490960502
+Slow Walking,slow walking03_segment_0_ik.mot,SlowWalking4.mot,slow walking_segment_0_ik.mot,SlowWalking3.mot,-0.8166666666666667,-1.9666666666666666,0.5318852647933823,0.42130292607387765,0.18314644861143886,0.05222719400209733
+Squat,squat01_segment_0_ik.mot,Squat2_1.mot,squat02_segment_0_ik.mot,Squat2.mot,0.8666666666666667,0.15,0.8504620251575975,0.9744335856581111,0.4824791748747217,0.725482393481112
+Static T-Pose,static_segment_0_ik.mot,StaticTPose.mot,static_segment_0_ik.mot,StaticTPose.mot,0.0,0.0,,,-16.345050547723865,-10.938457094270126

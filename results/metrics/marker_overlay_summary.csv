@@ -1,0 +1,11 @@
+Scenario,Camera,Marker_Frame_Used,Marker_RMSE_m,Common_Markers,MoCap_Marker_File,OpenCap_Marker_File
+Fast Walking,Front,1031,0.16449194662734518,23,fast walking03_segment_0.trc,FastWalking2.trc
+Fast Walking,Side,18,0.11140737792560099,24,fast walking01_segment_0.trc,FastWalking1_1.trc
+Jogging,Front,119,0.1712896819658905,24,jogging01_segment_0.trc,Jogging2.trc
+Jogging,Side,183,0.1813998401897397,24,jogging04_segment_0.trc,Jogging3_good.trc
+Slow Walking,Front,514,0.10011252293981471,24,slow walking03_segment_0.trc,SlowWalking4.trc
+Slow Walking,Side,822,0.1680187917548689,23,slow walking_segment_0.trc,SlowWalking3.trc
+Squat,Front,61,0.07413521586523539,24,squat01_segment_0.trc,Squat2_1.trc
+Squat,Side,239,0.2732650388703946,23,squat02_segment_0.trc,Squat2.trc
+Static T-Pose,Front,536,0.06307603322356158,24,static_segment_0.trc,StaticTPose.trc
+Static T-Pose,Side,536,0.06257716778763044,24,static_segment_0.trc,StaticTPose.trc
