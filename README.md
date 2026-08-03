@@ -5,6 +5,8 @@
 
 A quantitative benchmarking framework comparing **OpenCap Monocular** (single-smartphone 3D pose estimation) against optical **Motion Capture** (ground-truth reference processed via AddBiomechanics & Rajagopal 2016 model).
 
+*Conducted at the Machine Learning and Data Analytics Lab (MaD Lab), Department of Artificial Intelligence in Biomedical Engineering (AIBE), Friedrich-Alexander-Universität Erlangen-Nürnberg (FAU).*
+
 ---
 
 <p align="center">
